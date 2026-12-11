@@ -1,0 +1,81 @@
+{
+  "name": "Bracken Path Sessions",
+  "tagline": "Small-group outdoor sessions",
+  "description": "Find a session that fits your experience and ask what to bring.",
+  "theme": {
+    "preset": "active-clear"
+  },
+  "header_layout": "standard",
+  "footer_layout": "compact",
+  "mobile_call_bar": true,
+  "nav": [
+    {
+      "label": "Explore",
+      "children": [
+        {
+          "label": "Classes",
+          "link": "/classes/"
+        },
+        {
+          "label": "Dates",
+          "link": "/dates/"
+        },
+        {
+          "label": "Packages and prices",
+          "link": "/packages-and-prices/"
+        },
+        {
+          "label": "Safety",
+          "link": "/safety/"
+        },
+        {
+          "label": "Gallery",
+          "link": "/gallery/"
+        },
+        {
+          "label": "FAQ",
+          "link": "/faq/"
+        }
+      ]
+    },
+    {
+      "label": "Book",
+      "link": "/book/"
+    },
+    {
+      "label": "About",
+      "link": "/about/"
+    },
+    {
+      "label": "Contact",
+      "link": "/contact/"
+    }
+  ],
+  "main_action": {
+    "label": "Explore sessions",
+    "link": "/classes/"
+  },
+  "contact": {},
+  "footer": {
+    "text": "Bracken Path Sessions is a fictional example.",
+    "columns": [
+      {
+        "title": "Site information",
+        "links": [
+          {
+            "label": "Privacy",
+            "link": "/privacy/"
+          },
+          {
+            "label": "Terms",
+            "link": "/terms/"
+          },
+          {
+            "label": "Accessibility",
+            "link": "/accessibility/"
+          }
+        ]
+      }
+    ]
+  }
+}
