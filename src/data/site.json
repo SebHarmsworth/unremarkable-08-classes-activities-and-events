@@ -1,7 +1,7 @@
 {
   "name": "Bracken Path Sessions",
   "tagline": "Small-group outdoor sessions",
-  "description": "Find a session that fits your experience and ask what to bring.",
+  "description": "Small-group trail running, navigation and family walks in the woods around Mereford. See the next sessions, check prices and book a place.",
   "theme": {
     "preset": "active-clear"
   },
@@ -52,10 +52,15 @@
     }
   ],
   "main_action": {
-    "label": "Explore sessions",
-    "link": "/classes/"
+    "label": "Book a session",
+    "link": "/book/"
   },
-  "contact": {},
+  "contact": {
+    "email": "hello@brackenpath.example",
+    "phone": "01632 960318",
+    "address": "Bracken Gate car park, Haldon Road, Mereford LE16 0AF",
+    "hours": "Office Monday to Friday, 9 to 5. Sessions at weekends and on Wednesday evenings"
+  },
   "footer": {
     "text": "Bracken Path Sessions is a fictional example.",
     "columns": [
@@ -77,5 +82,52 @@
         ]
       }
     ]
-  }
+  },
+  "motion": "subtle",
+  "business": {
+    "type": "SportsActivityLocation",
+    "street_address": "Bracken Gate car park, Haldon Road",
+    "locality": "Mereford",
+    "region": "Leicestershire",
+    "postal_code": "LE16 0AF",
+    "country": "GB",
+    "hours": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      {
+        "days": [
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "08:30",
+        "closes": "13:00"
+      }
+    ],
+    "price_range": "£8 to £65",
+    "legal": {
+      "registered_name": "[fill in: the registered name of the business | example: Bracken Path Sessions Ltd]",
+      "company_number": "[fill in: company number, or delete if a sole trader | example: 00000000]",
+      "registered_office": "[fill in: registered office address | example: 3 Quarry Row, Mereford LE16 0AG]",
+      "registered_in": "[fill in: where the company is registered | example: England and Wales]"
+    }
+  },
+  "social": [
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://facebook.com/"
+    }
+  ]
 }

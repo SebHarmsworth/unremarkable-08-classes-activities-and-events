@@ -4,13 +4,13 @@ description: Terms for using this website.
 noindex: true
 ---
 
-Last updated: [fill in: date these terms were checked]
+Last updated: [fill in: date these terms were checked | example: 11 December 2026]
 
-These terms explain how you may use this website. They do not set the terms for buying goods or services from us. [delete this sentence if the business has no separate terms of sale or service] If we have separate terms for sales or services, read them here: [fill in: link to the business's terms of sale or service].
+These terms explain how you may use this website. They do not set the terms for buying goods or services from us. [delete this sentence if the business has no separate terms of sale or service] If we have separate terms for sales or services, read them here: [fill in: link to the business's terms of sale or service | example: our cancellation terms on the packages and prices page].
 
 ## Who we are
 
-This website is operated by [fill in: legal business name], trading as [fill in: trading name, or delete these words]. You can contact us at [fill in: postal address] or [fill in: email address]. [fill in: registered name, company or LLP number, registered office and place of registration where applicable, or delete] [fill in: VAT registration number where disclosure is required, or delete]
+This website is operated by [fill in: legal business name | example: Bracken Path Sessions Ltd], trading as [fill in: trading name, or delete these words | example: Bracken Path Sessions]. You can contact us at [fill in: postal address | example: 3 Quarry Row, Mereford LE16 0AG] or [fill in: email address | example: hello@brackenpath.example]. [fill in: registered name, company or LLP number, registered office and place of registration where applicable, or delete | example: Bracken Path Sessions Ltd, company number 00000000, registered at 3 Quarry Row, Mereford LE16 0AG, in England and Wales] [fill in: VAT registration number where disclosure is required, or delete | example: not VAT registered, so no number is shown]
 
 ## Using this website
 
@@ -18,7 +18,11 @@ You may use this website for lawful purposes. Do not use it in a way that harms 
 
 ## Information on this website
 
-We try to keep information on this website accurate and up to date. It describes [fill in: the business, products or services covered by this website]. If information may have changed, contact us at [fill in: contact email or phone] before relying on it. This wording does not limit rights you may have under the [Consumer Rights Act 2015](https://www.legislation.gov.uk/ukpga/2015/15/part/1/enacted).
+We try to keep information on this website accurate and up to date. It describes [fill in: the business, products or services covered by this website | example: outdoor trail, navigation and family sessions run by Bracken Path Sessions]. If information may have changed, contact us at [fill in: contact email or phone | example: hello@brackenpath.example or 01632 960318] before relying on it. This wording does not limit rights you may have under the [Consumer Rights Act 2015](https://www.legislation.gov.uk/ukpga/2015/15/part/1/enacted).
+
+## Booking, safety and cancellation
+
+Sessions are booked under the terms on our packages and prices page, and you agree to follow the safety rules on our safety page, including the age rules and telling us about any injury or health condition. We can refuse or end a place if it is unsafe for you or the group. [fill in: your cancellation and refund terms | example: free cancellation up to 48 hours before; a credit after that; full refund if we cancel]
 
 ## Links to other websites
 
@@ -26,7 +30,7 @@ This website may link to websites operated by other organisations. We do not con
 
 ## Liability
 
-Nothing in these terms excludes or limits liability where the law does not allow it to be excluded or limited. Consumer rights and restrictions on excluding certain liabilities continue to apply under the [Consumer Rights Act 2015](https://www.legislation.gov.uk/ukpga/2015/15/part/1/enacted), including [sections 31 and 65](https://www.legislation.gov.uk/ukpga/2015/15/part/1/chapter/2) and [section 57 on services](https://www.legislation.gov.uk/ukpga/2015/15/section/57), and its [rules on fairness of consumer terms](https://www.legislation.gov.uk/ukpga/2015/15/part/2/enacted). [fill in: any further limit of liability for this website, checked by a legal adviser, or delete]
+Nothing in these terms excludes or limits liability where the law does not allow it to be excluded or limited. Consumer rights and restrictions on excluding certain liabilities continue to apply under the [Consumer Rights Act 2015](https://www.legislation.gov.uk/ukpga/2015/15/part/1/enacted), including [sections 31 and 65](https://www.legislation.gov.uk/ukpga/2015/15/part/1/chapter/2) and [section 57 on services](https://www.legislation.gov.uk/ukpga/2015/15/section/57), and its [rules on fairness of consumer terms](https://www.legislation.gov.uk/ukpga/2015/15/part/2/enacted). [fill in: any further limit of liability for this website, checked by a legal adviser, or delete | example: We are not responsible for the content of websites we link to.]
 
 ## Law and courts
 
